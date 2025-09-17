@@ -5,7 +5,7 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations: 
-      app_store_connect: EmpireofGods       
+      app_store_connect: EmpireOfGods       
     environment: 
       ios_signing:         
         distribution_type: app_store
@@ -15,8 +15,8 @@ workflows:
         APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgisjnSisMYr4CTMA7+m6nZAHZ51lzI59QAZlM0P+yXIqgCgYIKoZIzj0DAQehRANCAARvLuOeAdbL2ldVrhFBuZV44fzkxo23QZrlNRA+uUIQACpu1j9H055Q6rZcdGnoSghKXdSDOtGITryPglK0VzTd"
         APP_STORE_CONNECT_API_KEY_ID: "CBSY8526W2"
         BUNDLE_ID: "com.eempireoofggodss"
-        XCODE_WORKSPACE: "EmpireofGods.xcworkspace"
-        XCODE_SCHEME: "EmpireofGods"
+        XCODE_WORKSPACE: "EmpireOfGods.xcworkspace"
+        XCODE_SCHEME: "EmpireOfGods"
       xcode: latest
       cocoapods: default
     scripts:
