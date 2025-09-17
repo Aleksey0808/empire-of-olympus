@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "890728492663",
+    "project_id": "empire-of-olympus-985b5",
+    "storage_bucket": "empire-of-olympus-985b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890728492663:android:1b5db8efe600007f35e072",
+        "android_client_info": {
+          "package_name": "com.eempiireoffollympuss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIU_i2L_caOWwqyORf6U6dPlZ3FPdvDKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890728492663:android:4f8d636b2b4d896c35e072",
+        "android_client_info": {
+          "package_name": "com.ggolldenoollympuss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIU_i2L_caOWwqyORf6U6dPlZ3FPdvDKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
